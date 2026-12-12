@@ -3,7 +3,7 @@ package appejercicio2.pkg3;
 public class AppEjercicio23 {
 
     public static void main(String[] args) {
-        Automóvil auto1 = new Automóvil("Ford",2018,3,tipoCom.DIESEL,tipoA.EJECUTIVO,5,6,250,tipoColor.NEGRO,true);
+        Automóvil auto1 = new Automóvil("Ford",2020,3,tipoCom.DIESEL,tipoA.EJECUTIVO,5,6,250,tipoColor.NEGRO,true);
         auto1.imprimir();
         
         auto1.setVelocidadActual(240);
